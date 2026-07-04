@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>ScamShield</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🛡 ScamShield</h1>
+
+<button id="themeBtn">
+🌙 Dark Mode
+</button>
+
+</header>
+
+
+<section class="container">
+<div class="card">
+
+<h2>About ScamShield</h2>
+
+<p>
+
+ScamShield is an AI-assisted cybersecurity dashboard
+that helps users identify suspicious messages,
+check URL safety, improve password security,
+track cyber threats, and increase online awareness.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🔐 Password Strength</h2>
+
+<input
+type="password"
+id="passwordInput"
+placeholder="Enter password">
+
+<button onclick="checkPassword()">
+Check
+</button>
+
+<div class="progress">
+
+<div id="strengthBar"></div>
+
+</div>
+
+<p id="passwordResult"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>💬 Scam Message Detector</h2>
+
+<textarea
+id="messageInput"
+placeholder="Paste message">
+</textarea>
+
+<button onclick="checkMessage()">
+Analyze
+</button>
+
+<p id="messageResult"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🌐 URL Safety Scanner</h2>
+
+<input
+id="urlInput"
+placeholder="Enter URL">
+
+<button onclick="checkURL()">
+Scan URL
+</button>
+
+<p id="urlResult"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🎤 Voice Scan</h2>
+
+<button onclick="startVoice()">
+Start Recording
+</button>
+
+<p id="voiceStatus">
+
+Press and speak
+
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>📊 Security Score</h2>
+
+<h1 id="overallScore">
+100/100
+</h1>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🚨 Cyber Threat News</h2>
+
+<ul id="newsList">
+
+<li>Loading...</li>
+
+</ul>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>💡 Cyber Tip</h2>
+
+<p id="tip">
+Loading...
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>📈 Analytics</h2>
+
+<canvas id="riskChart"></canvas>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>📝 History</h2>
+
+<ul id="history"></ul>
+
+</div>
+
+</section>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
